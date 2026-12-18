@@ -1,0 +1,181 @@
+[
+  {
+    "model": "taller.cliente",
+    "pk": 1,
+    "fields": {
+      "rut": "17602934-K",
+      "nombre": "Valentina Araya Pizarro",
+      "correo": "valentina.araya@correo.cl",
+      "telefono": "+56976543210"
+    }
+  },
+  {
+    "model": "taller.cliente",
+    "pk": 2,
+    "fields": {
+      "rut": "76120045-3",
+      "nombre": "Logística Austral Ltda.",
+      "correo": "operaciones@logisticaaustral.cl",
+      "telefono": "+56652345678"
+    }
+  },
+  {
+    "model": "taller.cliente",
+    "pk": 3,
+    "fields": {
+      "rut": "18904567-0",
+      "nombre": "Diego Navarrete Cárcamo",
+      "correo": "diego.navarrete@correo.cl",
+      "telefono": "+56998761234"
+    }
+  },
+  {
+    "model": "taller.categoriaservicio",
+    "pk": 1,
+    "fields": {
+      "nombre": "Cambio de Aceite y Filtros",
+      "descripcion": "Cambio de aceite de motor, filtro de aceite, aire y combustible según pauta del fabricante.",
+      "activa": true
+    }
+  },
+  {
+    "model": "taller.categoriaservicio",
+    "pk": 2,
+    "fields": {
+      "nombre": "Suspensión y Dirección",
+      "descripcion": "Revisión de amortiguadores, rótulas, terminales de dirección y bujes.",
+      "activa": true
+    }
+  },
+  {
+    "model": "taller.categoriaservicio",
+    "pk": 3,
+    "fields": {
+      "nombre": "Carga de Aire Acondicionado",
+      "descripcion": "Recarga de gas refrigerante y revisión del sistema de climatización (servicio suspendido por falta de técnico certificado).",
+      "activa": false
+    }
+  },
+  {
+    "model": "taller.vehiculo",
+    "pk": 1,
+    "fields": {
+      "patente": "KLRT45",
+      "marca": "Nissan",
+      "modelo": "Navara",
+      "anio": 2022,
+      "propietario": 1
+    }
+  },
+  {
+    "model": "taller.vehiculo",
+    "pk": 2,
+    "fields": {
+      "patente": "BWXZ81",
+      "marca": "Ford",
+      "modelo": "Ranger",
+      "anio": 2018,
+      "propietario": 2
+    }
+  },
+  {
+    "model": "taller.vehiculo",
+    "pk": 3,
+    "fields": {
+      "patente": "JPDV27",
+      "marca": "Suzuki",
+      "modelo": "Swift",
+      "anio": 2015,
+      "propietario": 3
+    }
+  },
+  {
+    "model": "taller.vehiculo",
+    "pk": 4,
+    "fields": {
+      "patente": "RFHS93",
+      "marca": "Volkswagen",
+      "modelo": "Crafter",
+      "anio": 2024,
+      "propietario": 2
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 1,
+    "fields": {
+      "folio": "RS-1001",
+      "vehiculo": 1,
+      "categoria": 1,
+      "diagnostico": "Cambio de aceite 5W-30 y filtros a los 40.000 km. Se recomienda revisar pastillas en la próxima visita.",
+      "costo_total": "72500.00",
+      "estado": "FINALIZADA",
+      "fecha_creacion": "2026-12-02T10:40:00-03:00"
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 2,
+    "fields": {
+      "folio": "RS-1002",
+      "vehiculo": 2,
+      "categoria": 2,
+      "diagnostico": "Amortiguadores traseros con filtración de aceite. Se reemplaza el par y se alinea la dirección.",
+      "costo_total": "264000.00",
+      "estado": "FINALIZADA",
+      "fecha_creacion": "2026-12-04T16:10:00-03:00"
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 3,
+    "fields": {
+      "folio": "RS-1003",
+      "vehiculo": 4,
+      "categoria": 1,
+      "diagnostico": "Furgón de reparto ingresa para mantención de flota de los 15.000 km.",
+      "costo_total": "118000.00",
+      "estado": "EN_REPARACION",
+      "fecha_creacion": "2026-12-09T09:05:00-03:00"
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 4,
+    "fields": {
+      "folio": "RS-1004",
+      "vehiculo": 3,
+      "categoria": 2,
+      "diagnostico": "Golpe seco en la dirección al pasar por baches.",
+      "costo_total": "89900.00",
+      "estado": "EN_REPARACION",
+      "fecha_creacion": "2026-12-11T14:30:00-03:00"
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 5,
+    "fields": {
+      "folio": "RS-1005",
+      "vehiculo": 1,
+      "categoria": 2,
+      "diagnostico": "Vibración en el volante sobre 80 km/h.",
+      "costo_total": "35000.00",
+      "estado": "INGRESADA",
+      "fecha_creacion": "2026-12-15T11:50:00-03:00"
+    }
+  },
+  {
+    "model": "taller.ordentrabajo",
+    "pk": 6,
+    "fields": {
+      "folio": "RS-1006",
+      "vehiculo": 2,
+      "categoria": 1,
+      "diagnostico": "Cambio de aceite y filtros programado por kilometraje.",
+      "costo_total": "68000.00",
+      "estado": "INGRESADA",
+      "fecha_creacion": "2026-12-16T17:25:00-03:00"
+    }
+  }
+]

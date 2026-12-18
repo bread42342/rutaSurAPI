@@ -1,0 +1,17 @@
+# Variables de entorno con credenciales
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Django
+db.sqlite3
+*.log
+
+# Editores
+.vscode/
+.idea/
